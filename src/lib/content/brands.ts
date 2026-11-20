@@ -40,12 +40,6 @@ export const brandLogos: BrandLogo[] = [
     height: 200,
   },
   {
-    name: "The Fidget Game",
-    src: "/images/brands/the-fidget-game.webp",
-    width: 364,
-    height: 200,
-  },
-  {
     name: "earth breath",
     src: "/images/brands/earth-breath.webp",
     width: 520,
@@ -57,12 +51,6 @@ export const brandLogos: BrandLogo[] = [
     src: "/images/brands/monica-and-me.webp",
     width: 449,
     height: 200,
-  },
-  {
-    name: "Max Green Alchemy",
-    src: "/images/brands/max-green-alchemy.webp",
-    width: 520,
-    height: 185,
   },
   { name: "R", src: "/images/brands/r-brand.webp", width: 223, height: 200 },
 ];
