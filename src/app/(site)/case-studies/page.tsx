@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Case Studies",
   description:
     "Real brands, real results. See how we grew sales, cut ACOS and lifted ROAS for Amazon brands across categories.",
+  alternates: { canonical: "/case-studies" },
 };
 
 export default function CaseStudiesPage() {

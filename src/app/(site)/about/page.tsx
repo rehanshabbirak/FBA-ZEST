@@ -9,6 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Us",
   description: `${site.name} is an Amazon brand management agency combining marketplace expertise, data-driven strategy and creative execution to grow brands profitably.`,
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

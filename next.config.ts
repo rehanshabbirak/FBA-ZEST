@@ -39,7 +39,16 @@ const nextConfig: NextConfig = {
       ["/scaling-profitably-insights-for-e-commerce-growth", "/blogs"],
       ["/scaling-profitably-insights-for-e-commerce-growth/feed", "/blogs"],
     ];
-    return map.map(([source, destination]) => ({ source, destination, permanent: true }));
+    return [
+      // Serve the site only on fbazest.com so Google doesn't index www duplicates.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.fbazest.com" }],
+        destination: "https://fbazest.com/:path*",
+        permanent: true,
+      },
+      ...map.map(([source, destination]) => ({ source, destination, permanent: true })),
+    ];
   },
   async headers() {
     return [

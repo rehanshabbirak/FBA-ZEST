@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   title: "Amazon Account Management Agency",
   description:
     "We build, grow and scale Amazon brands. From strategy to execution — PPC, listing optimization, content and analytics that drive profitable growth.",
+  alternates: { canonical: "/" },
 };
 
 export default function HomePage() {

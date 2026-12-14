@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "Our Services",
   description:
     "Amazon brand management, PPC advertising, digital marketing, supply chain, content creation and growth consulting — end-to-end solutions for Amazon and beyond.",
+  alternates: { canonical: "/services" },
 };
 
 export default function ServicesPage() {

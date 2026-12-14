@@ -21,6 +21,7 @@ export const metadata: Metadata = {
   title: "Blogs",
   description:
     "Expert Amazon strategies, PPC tactics, SEO guides and case studies to help your brand rank higher, sell more and scale profitably.",
+  alternates: { canonical: "/blogs" },
 };
 
 type SearchParams = Promise<{

@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title: "Contact Us",
   description:
     "Talk to our Amazon experts. Get a free consultation on PPC, SEO, listing optimization and brand growth — we reply within 24 hours.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
