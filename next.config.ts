@@ -31,6 +31,10 @@ const nextConfig: NextConfig = {
         "/blogs/the-complete-guide-to-scaling-your-amazon-brand-in-2026",
       ],
       ["/blogs/brand-registry-benefits-you-can-t-ignore", "/services/brand-management"],
+      [
+        "/blogs/amazon-ppc-strategy-how-to-build-a-scalable-advertising-system-that-actually-drives-growth",
+        "/blogs/7-amazon-ppc-strategies-that-actually-work-in-2026",
+      ],
       ["/unlocking-e-commerce-growth-for-multi-channel-brands", "/services/marketplace-expansion"],
       ["/scaling-profitably-insights-for-e-commerce-growth", "/blogs"],
       ["/scaling-profitably-insights-for-e-commerce-growth/feed", "/blogs"],
