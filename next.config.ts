@@ -14,6 +14,29 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "cdn.sanity.io", pathname: "/**" },
     ],
   },
+  // Old WordPress URLs still reported as 404 in Search Console.
+  async redirects() {
+    const map: [string, string][] = [
+      ["/home", "/"],
+      ["/about-3", "/about"],
+      ["/contact-2", "/contact"],
+      ["/connect-with-us", "/contact"],
+      ["/services-2", "/services"],
+      ["/dtc-growth", "/services"],
+      ["/testimonials", "/case-studies"],
+      ["/faq", "/#faq"],
+      ["/insights", "/blogs"],
+      [
+        "/blogs/the-complete-guide-to-scaling-your-amazon-brand-in-2024",
+        "/blogs/the-complete-guide-to-scaling-your-amazon-brand-in-2026",
+      ],
+      ["/blogs/brand-registry-benefits-you-can-t-ignore", "/services/brand-management"],
+      ["/unlocking-e-commerce-growth-for-multi-channel-brands", "/services/marketplace-expansion"],
+      ["/scaling-profitably-insights-for-e-commerce-growth", "/blogs"],
+      ["/scaling-profitably-insights-for-e-commerce-growth/feed", "/blogs"],
+    ];
+    return map.map(([source, destination]) => ({ source, destination, permanent: true }));
+  },
   async headers() {
     return [
       {
