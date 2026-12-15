@@ -8,7 +8,6 @@ export const site = {
   description:
     "We help Amazon brands grow smarter, sell more, and scale beyond limits.",
   email: "contact@fbazest.com",
-  address: "150-H-1 Johar Town, Lahore",
 } as const;
 
 export const bookingUrl = "https://calendly.com/fbazest/30min";

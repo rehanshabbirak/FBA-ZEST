@@ -95,9 +95,6 @@ export function Footer() {
                 {site.email}
               </a>
             </ContactRow>
-            <ContactRow icon="location-pin" label="Location">
-              {site.address}
-            </ContactRow>
           </ul>
         </div>
       </Container>

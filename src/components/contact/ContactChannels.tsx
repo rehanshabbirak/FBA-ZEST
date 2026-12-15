@@ -17,12 +17,6 @@ const channels: Channel[] = [
     note: "We typically reply within 24 hours",
   },
   {
-    icon: "location-pin",
-    title: "Our Office",
-    lines: [{ text: site.address }],
-    note: "We welcome visitors by appointment",
-  },
-  {
     icon: "clock",
     title: "Business Hours",
     lines: [{ text: "Monday – Saturday" }, { text: "9:00 AM – 6:00 PM (ET)" }],
