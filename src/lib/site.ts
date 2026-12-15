@@ -8,8 +8,6 @@ export const site = {
   description:
     "We help Amazon brands grow smarter, sell more, and scale beyond limits.",
   email: "contact@fbazest.com",
-  phone: "+92 317 4633207",
-  phoneHref: "+923174633207",
   address: "150-H-1 Johar Town, Lahore",
 } as const;
 

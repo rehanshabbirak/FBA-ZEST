@@ -17,12 +17,6 @@ const channels: Channel[] = [
     note: "We typically reply within 24 hours",
   },
   {
-    icon: "phone",
-    title: "Call Us",
-    lines: [{ text: site.phone, href: `tel:${site.phoneHref}` }],
-    note: "Mon – Sat, 9:00 AM – 6:00 PM (ET)",
-  },
-  {
     icon: "location-pin",
     title: "Our Office",
     lines: [{ text: site.address }],

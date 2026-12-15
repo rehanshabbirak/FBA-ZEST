@@ -95,14 +95,6 @@ export function Footer() {
                 {site.email}
               </a>
             </ContactRow>
-            <ContactRow icon="phone" label="Phone">
-              <a
-                href={`tel:${site.phoneHref}`}
-                className="transition-colors hover:text-teal-400"
-              >
-                {site.phone}
-              </a>
-            </ContactRow>
             <ContactRow icon="location-pin" label="Location">
               {site.address}
             </ContactRow>

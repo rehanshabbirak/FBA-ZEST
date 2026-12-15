@@ -171,12 +171,6 @@ export const privacyPolicySections: PolicySection[] = [
         value: site.email,
         href: `mailto:${site.email}`,
       },
-      {
-        icon: "phone",
-        label: "Phone",
-        value: site.phone,
-        href: `tel:${site.phoneHref}`,
-      },
       { icon: "location", label: "Address", value: site.address },
     ],
   },
