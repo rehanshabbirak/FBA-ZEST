@@ -25,7 +25,7 @@ export function ServicesGrid() {
               key={service.id}
               id={service.id}
               className={cn(
-                "h-full scroll-mt-24",
+                "h-full scroll-mt-32",
                 // Seven services leave one card alone on the final row. Hold it
                 // to a single column's width and centre it rather than letting
                 // it hug the left edge.

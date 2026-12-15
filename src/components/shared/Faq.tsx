@@ -7,7 +7,7 @@ import { faqs } from "@/lib/content/faq";
 
 export function Faq() {
   return (
-    <section data-testid="faq" id="faq" className="scroll-mt-24 bg-white">
+    <section data-testid="faq" id="faq" className="scroll-mt-32 bg-white">
       <Container className="py-10 lg:py-12">
         <Reveal className="text-center">
           <Eyebrow>FAQ</Eyebrow>

@@ -91,7 +91,7 @@ function Section({
     <article
       id={section.id}
       className={cn(
-        "scroll-mt-24 border-b border-line py-7",
+        "scroll-mt-32 border-b border-line py-7",
         index === 0 && "pt-0",
         index === total - 1 && "border-b-0",
       )}

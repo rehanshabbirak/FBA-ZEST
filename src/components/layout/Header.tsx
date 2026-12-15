@@ -262,7 +262,7 @@ export function Header() {
           setOpen(false);
           setExpanded(null);
         }}
-        className="absolute inset-x-0 top-full max-h-[calc(100dvh-var(--spacing)*18)] overflow-y-auto border-t border-white/10 bg-black shadow-[0_1.125rem_2.5rem_-0.75rem_rgba(0,0,0,0.75)] lg:hidden"
+        className="absolute inset-x-0 top-full max-h-[calc(100dvh-var(--spacing)*28)] overflow-y-auto border-t border-white/10 bg-black shadow-[0_1.125rem_2.5rem_-0.75rem_rgba(0,0,0,0.75)] lg:hidden"
       >
         <Container className="py-4">
           <nav aria-label="Mobile">

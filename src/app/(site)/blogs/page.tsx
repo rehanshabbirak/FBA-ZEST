@@ -67,7 +67,7 @@ export default async function BlogsPage({
           <div className="flex flex-col gap-7">
             {showFeatured ? <FeaturedPost post={featured} /> : null}
 
-            <div id={BLOG_LIST_ANCHOR} className="scroll-mt-24">
+            <div id={BLOG_LIST_ANCHOR} className="scroll-mt-32">
               <CategoryFilter active={category} query={query} />
             </div>
 

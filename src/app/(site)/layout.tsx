@@ -13,8 +13,11 @@ export default function SiteLayout({
       >
         Skip to content
       </a>
-      <TopBar />
-      <Header />
+      {/* Top bar and header stay pinned together while the page scrolls. */}
+      <div className="sticky top-0 z-50">
+        <TopBar />
+        <Header />
+      </div>
       <main id="main" className="flex-1">
         {children}
       </main>

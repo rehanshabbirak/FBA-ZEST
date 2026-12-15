@@ -57,7 +57,7 @@ function Block({ block, number }: { block: ArticleBlock; number: number }) {
       return (
         <h2
           id={headingId(block.title)}
-          className="scroll-mt-28 pt-3 text-[1.1875rem] leading-snug font-bold text-ink lg:text-xl"
+          className="scroll-mt-36 pt-3 text-[1.1875rem] leading-snug font-bold text-ink lg:text-xl"
         >
           <span className="text-teal-600">{number}.</span> {block.title}
         </h2>

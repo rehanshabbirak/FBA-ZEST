@@ -28,16 +28,6 @@ export function TopBar() {
             <span className="hidden sm:inline">{site.email}</span>
           </a>
 
-          {divider}
-
-          <a
-            href={`tel:${site.phoneHref}`}
-            aria-label={`Call ${site.phone}`}
-            className="inline-flex items-center gap-2 transition-colors duration-200 hover:text-teal-400"
-          >
-            <Icon name="phone" size={15} className="shrink-0 text-white/50" />
-            <span className="hidden sm:inline">{site.phone}</span>
-          </a>
 
           {divider}
 
