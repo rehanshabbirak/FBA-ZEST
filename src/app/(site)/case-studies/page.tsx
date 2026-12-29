@@ -15,7 +15,7 @@ export default function CaseStudiesPage() {
   return (
     <>
       <CaseStudiesHero />
-      <TrustBar heading="Trusted by 100+ brands worldwide" dividers />
+      <TrustBar heading="Trusted by 30+ brands worldwide" dividers />
       <CaseStudyList />
       <CTABanner
         icon="target"

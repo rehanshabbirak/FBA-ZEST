@@ -10,15 +10,15 @@ import { agencyStats, type Stat } from "@/lib/stats";
 import { RevealText } from "@/components/motion/RevealText";
 
 const icons: Record<Stat["key"], IconName> = {
-  salesGrowth: "growth-arrow",
-  ppcSales: "megaphone",
+  ukSales: "growth-arrow",
+  usSales: "chart-line",
   acos: "target",
-  buyBox: "chart-bar",
+  brands: "chart-bar",
 };
 
 // The panel is a vertical stack beside the photo and only has room for three;
-// Buy Box is the least relevant of the four to a services page.
-const shown = agencyStats.filter((stat) => stat.key !== "buyBox");
+// the brand count is the least relevant of the four to a services page.
+const shown = agencyStats.filter((stat) => stat.key !== "brands");
 
 const PHOTO_ALT =
   "An Amazon brand manager reviewing performance dashboards on a laptop, with a rising sales chart behind him.";

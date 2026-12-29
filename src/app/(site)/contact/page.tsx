@@ -26,7 +26,7 @@ export default function ContactPage() {
         </Container>
       </section>
 
-      <TrustBar heading="Trusted by 300+ Amazon brands growing with us" dividers />
+      <TrustBar heading="Trusted by 30+ Amazon brands" dividers />
 
       <CTABanner
         icon="calendar"

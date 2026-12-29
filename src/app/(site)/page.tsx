@@ -8,7 +8,7 @@ import { WeeklyReporting } from "@/components/home/WeeklyReporting";
 import { AboutSnapshot } from "@/components/home/AboutSnapshot";
 import { FitCheck } from "@/components/home/FitCheck";
 import { WhyUs } from "@/components/home/WhyUs";
-import { Testimonials } from "@/components/home/Testimonials";
+import { AccountResults } from "@/components/home/AccountResults";
 import { ProofResults } from "@/components/home/ProofResults";
 import { Faq } from "@/components/shared/Faq";
 import { GrowthChapter } from "@/components/home/GrowthChapter";
@@ -32,7 +32,7 @@ export default function HomePage() {
       <AboutSnapshot />
       <FitCheck />
       <WhyUs />
-      <Testimonials />
+      <AccountResults />
       <ProofResults />
       <Faq />
       <GrowthChapter />

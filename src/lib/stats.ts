@@ -1,5 +1,5 @@
 export type Stat = {
-  key: "salesGrowth" | "ppcSales" | "acos" | "buyBox";
+  key: "ukSales" | "usSales" | "acos" | "brands";
   value: number;
   prefix?: string;
   suffix?: string;
@@ -9,26 +9,30 @@ export type Stat = {
 
 export const agencyStats: Stat[] = [
   {
-    key: "salesGrowth",
+    key: "ukSales",
     value: 242,
     prefix: "+",
     suffix: "%",
-    label: "Client Sales Growth",
+    label: "Monthly sales, one UK account, Dec 2023 to May 2024",
   },
   {
-    key: "ppcSales",
-    value: 63.6,
+    key: "usSales",
+    value: 38,
     prefix: "+",
     suffix: "%",
-    decimals: 1,
-    label: "PPC Sales Increase",
+    label: "Monthly sales, one US account, Feb to Mar 2024",
   },
-  { key: "acos", value: 45, suffix: "%", label: "ACOS Reduction" },
   {
-    key: "buyBox",
-    value: 95.23,
+    key: "acos",
+    value: 43,
+    prefix: "−",
     suffix: "%",
-    decimals: 2,
-    label: "Buy Box Won",
+    label: "ACOS, one supplements account",
+  },
+  {
+    key: "brands",
+    value: 30,
+    suffix: "+",
+    label: "Brands worked with",
   },
 ];

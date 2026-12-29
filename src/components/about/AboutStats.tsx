@@ -5,10 +5,10 @@ import { Reveal } from "@/components/ui/Reveal";
 import { agencyStats, type Stat } from "@/lib/stats";
 
 const icons: Record<Stat["key"], IconName> = {
-  salesGrowth: "chart-line",
-  ppcSales: "megaphone",
+  ukSales: "chart-line",
+  usSales: "growth-arrow",
   acos: "target",
-  buyBox: "trophy",
+  brands: "trophy",
 };
 
 export function AboutStats() {

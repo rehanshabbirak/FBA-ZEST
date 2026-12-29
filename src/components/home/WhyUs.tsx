@@ -9,10 +9,10 @@ import { RevealText } from "@/components/motion/RevealText";
 import { StaggerCards } from "@/components/motion/StaggerCards";
 
 const icons: Record<Stat["key"], IconName> = {
-  salesGrowth: "growth-arrow",
-  ppcSales: "megaphone",
+  ukSales: "growth-arrow",
+  usSales: "chart-line",
   acos: "target",
-  buyBox: "trophy",
+  brands: "trophy",
 };
 
 export function WhyUs() {

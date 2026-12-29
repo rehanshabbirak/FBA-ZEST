@@ -62,11 +62,11 @@ export const faqs: Faq[] = [
   {
     question: "What results can I expect from working with FBA Zest?",
     answer: [
-      "Results are unique to each business and depend on the campaign type, ad spend and niche. Across managed accounts, our clients have reported:",
+      "Results are unique to each business and depend on the campaign type, ad spend and niche. These are examples from three separate accounts:",
       [
-        "+242% client sales growth",
-        "+63.6% increase in PPC sales",
-        "45% reduction in ACOS",
+        "UK brand: monthly sales up 242%, from £78K to £268K, December 2023 to May 2024",
+        "US brand: monthly sales up 38%, from $69.3K to $95.7K, February to March 2024",
+        "Supplements brand: ACOS down from 74% to 42%, comparing a 36-day period with a later 31-day one",
       ],
     ],
   },
