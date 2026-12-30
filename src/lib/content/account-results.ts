@@ -34,3 +34,16 @@ export const accountResults: AccountResult[] = [
       "ACOS fell from 74% to 42%. Ad spend per day dropped 41% while ad sales per day rose 5%.",
   },
 ];
+
+// Named with the client's permission. The figures were given by our own team,
+// so this is our summary of the work, not a quote from the client.
+export const namedResult = {
+  client: "Unity Brands Group",
+  brands: ["Ellora Farms", "aletà"],
+  change: "+15%",
+  metric: "Sales in four months",
+  points: [
+    "Made the olive oil line more profitable",
+    "Launched a range of balsamic vinegar products",
+  ],
+};
